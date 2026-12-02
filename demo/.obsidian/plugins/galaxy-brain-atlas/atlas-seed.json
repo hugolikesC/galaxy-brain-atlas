@@ -1,0 +1,675 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "title": "Galaxy Home",
+      "group": -1,
+      "hub": false,
+      "summary": "This atlas follows a week at the fictional Moonbridge School. A shared laptop cart misses an update, a classroom loses a managed app, and the support team works out what happened. Every device, event and case in this vault is invented.",
+      "file": "Galaxy%20Home.md"
+    },
+    {
+      "id": 1,
+      "title": "Campus Fleet",
+      "group": 0,
+      "hub": true,
+      "summary": "Moonbridge keeps a shared cart for science classes and another for its library. The fleet desk records which lessons are affected and what has changed since the last working session.",
+      "file": "Campus%20Fleet/Campus%20Fleet.md"
+    },
+    {
+      "id": 2,
+      "title": "Policy Desk",
+      "group": 1,
+      "hub": true,
+      "summary": "The policy desk keeps a record of each approved setting, the groups that should receive it and the revision staff expect to see on a managed device.",
+      "file": "Policy%20Desk/Policy%20Desk.md"
+    },
+    {
+      "id": 3,
+      "title": "Service Health",
+      "group": 2,
+      "hub": true,
+      "summary": "The service desk compares fresh status reports with the school's normal reporting pattern. It keeps a small collection window so staff can investigate a gap without collecting unrelated classroom activity.",
+      "file": "Service%20Health/Service%20Health.md"
+    },
+    {
+      "id": 4,
+      "title": "Patch Review",
+      "group": 3,
+      "hub": true,
+      "summary": "The patch desk uses a small pilot before scheduling a shared-cart update. It records the installed build, the health checks that passed and the lesson-time window used for rollout.",
+      "file": "Patch%20Review/Patch%20Review.md"
+    },
+    {
+      "id": 5,
+      "title": "Incident Desk",
+      "group": 4,
+      "hub": true,
+      "summary": "The incident desk connects fleet observations to owners and follow-up checks. Its example handoffs use fictional device labels so the team can rehearse reporting without collecting student information.",
+      "file": "Incident%20Desk/Incident%20Desk.md"
+    },
+    {
+      "id": 6,
+      "title": "Build a comparison group",
+      "group": 0,
+      "hub": false,
+      "summary": "The team reserves two shared laptops for comparing reports. They have the same model, system release and assigned policy as the classroom devices and use the same scheduled check-in window.",
+      "file": "Campus%20Fleet/Build%20a%20comparison%20group.md"
+    },
+    {
+      "id": 7,
+      "title": "Library print queue disappears",
+      "group": 0,
+      "hub": false,
+      "summary": "On Tuesday, two library laptops lose the reading-room printer after a timetable change. A classroom device still has the queue. The librarian can print from the reference desk while the team checks the assignments.",
+      "file": "Campus%20Fleet/Library%20print%20queue%20disappears.md"
+    },
+    {
+      "id": 8,
+      "title": "Shared cart misses a check-in",
+      "group": 0,
+      "hub": false,
+      "summary": "At 08:40 on Monday, the science cart shows eleven recent device check-ins and one from Friday. The class can still use the device offline. The teacher reports that the update prompt never appeared.",
+      "file": "Campus%20Fleet/Shared%20cart%20misses%20a%20check-in.md"
+    },
+    {
+      "id": 9,
+      "title": "Escalate an unexplained change",
+      "group": 4,
+      "hub": false,
+      "summary": "An unexpected configuration change appears on several classroom devices. The planned change record covers only one pilot. The fleet administrator assigns the investigation to the school's incident lead.",
+      "file": "Incident%20Desk/Escalate%20an%20unexplained%20change.md"
+    },
+    {
+      "id": 10,
+      "title": "Record a case timeline",
+      "group": 4,
+      "hub": false,
+      "summary": "A timeline lets the service desk distinguish the time a teacher noticed a problem from the time a managed device stopped reporting.",
+      "file": "Incident%20Desk/Record%20a%20case%20timeline.md"
+    },
+    {
+      "id": 11,
+      "title": "Recovery and lesson learned",
+      "group": 4,
+      "hub": false,
+      "summary": "At the end of the library printing case, the policy owner confirms the intended group, the librarian completes a test print and the desk records a fresh check-in from each affected laptop.",
+      "file": "Incident%20Desk/Recovery%20and%20lesson%20learned.md"
+    },
+    {
+      "id": 12,
+      "title": "Pause an incomplete rollout",
+      "group": 3,
+      "hub": false,
+      "summary": "One pilot laptop shows the target build, but its classroom app no longer opens. The second pilot still works. The support lead pauses the next device group and retains the working classroom alternative.",
+      "file": "Patch%20Review/Pause%20an%20incomplete%20rollout.md"
+    },
+    {
+      "id": 13,
+      "title": "Pilot and observation window",
+      "group": 3,
+      "hub": false,
+      "summary": "The pilot uses two fictional library laptops after classes. The first records the install result and the second checks that the teaching app, printer and management reporting still work.",
+      "file": "Patch%20Review/Pilot%20and%20observation%20window.md"
+    },
+    {
+      "id": 14,
+      "title": "Verify an installed build",
+      "group": 3,
+      "hub": false,
+      "summary": "The patch console marks the library pilot complete. The technician verifies that the device itself shows the agreed build and that its normal classroom functions still work.",
+      "file": "Patch%20Review/Verify%20an%20installed%20build.md"
+    },
+    {
+      "id": 15,
+      "title": "Compare assigned and effective policy",
+      "group": 1,
+      "hub": false,
+      "summary": "The management console lists revision 7 for the science cart, but one laptop still reports revision 6. The school technician checks assignment and delivery separately before requesting another policy run.",
+      "file": "Policy%20Desk/Compare%20assigned%20and%20effective%20policy.md"
+    },
+    {
+      "id": 16,
+      "title": "Review a group change",
+      "group": 1,
+      "hub": false,
+      "summary": "A library device entered the general classroom group during a timetable update. The library printing assignment applies to a different approved group.",
+      "file": "Policy%20Desk/Review%20a%20group%20change.md"
+    },
+    {
+      "id": 17,
+      "title": "Collect a short diagnostic window",
+      "group": 2,
+      "hub": false,
+      "summary": "For the missed science-cart check-in, the support lead asks for the management status and delivery events between 08:30 and 09:00 on the fictional incident day.",
+      "file": "Service%20Health/Collect%20a%20short%20diagnostic%20window.md"
+    },
+    {
+      "id": 18,
+      "title": "Compare a reporting gap",
+      "group": 2,
+      "hub": false,
+      "summary": "The science cart's dashboard has a blank hourly interval. Staff first check whether one device missed its report, several devices shared a network interruption, or the dashboard itself is behind.",
+      "file": "Service%20Health/Compare%20a%20reporting%20gap.md"
+    },
+    {
+      "id": 19,
+      "title": "Expected service signals",
+      "group": 2,
+      "hub": false,
+      "summary": "In this exercise, managed classroom devices should report once per hour while awake on the school network. The baseline combines a recent check-in, the assigned configuration revision and a successful status report.",
+      "file": "Service%20Health/Expected%20service%20signals.md"
+    }
+  ],
+  "edges": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      15
+    ],
+    [
+      2,
+      16
+    ],
+    [
+      3,
+      17
+    ],
+    [
+      3,
+      18
+    ],
+    [
+      3,
+      19
+    ],
+    [
+      4,
+      6
+    ],
+    [
+      4,
+      12
+    ],
+    [
+      4,
+      13
+    ],
+    [
+      4,
+      14
+    ],
+    [
+      5,
+      9
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      5,
+      11
+    ],
+    [
+      6,
+      13
+    ],
+    [
+      6,
+      19
+    ],
+    [
+      7,
+      11
+    ],
+    [
+      7,
+      16
+    ],
+    [
+      8,
+      10
+    ],
+    [
+      8,
+      15
+    ],
+    [
+      8,
+      18
+    ],
+    [
+      9,
+      12
+    ],
+    [
+      9,
+      16
+    ],
+    [
+      9,
+      18
+    ],
+    [
+      10,
+      15
+    ],
+    [
+      10,
+      17
+    ],
+    [
+      11,
+      14
+    ],
+    [
+      12,
+      13
+    ],
+    [
+      12,
+      14
+    ],
+    [
+      13,
+      14
+    ],
+    [
+      14,
+      19
+    ],
+    [
+      15,
+      16
+    ],
+    [
+      15,
+      17
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      18,
+      19
+    ]
+  ],
+  "hubs": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "groups": [
+    {
+      "name": "Campus Fleet",
+      "color": "#b9c8ff"
+    },
+    {
+      "name": "Policy Desk",
+      "color": "#a8d9ff"
+    },
+    {
+      "name": "Service Health",
+      "color": "#c8a7f4"
+    },
+    {
+      "name": "Patch Review",
+      "color": "#96cfff"
+    },
+    {
+      "name": "Incident Desk",
+      "color": "#d7b3f5"
+    }
+  ],
+  "atlasRefresh": {
+    "version": 1,
+    "notes": {
+      "Galaxy Home.md": {
+        "index": 0,
+        "digest": "1abac1f5d6cbfbc33b5fd1dab7ee92f4424239da610f55e05a802c70a7de3e6d",
+        "identity": "",
+        "heading": "Galaxy Home"
+      },
+      "Campus Fleet/Campus Fleet.md": {
+        "index": 1,
+        "digest": "153ba909a2ea0086e3694920631f05f16d446b7fb2af3e16cb6b764028a6819b",
+        "identity": "",
+        "heading": "Campus Fleet"
+      },
+      "Policy Desk/Policy Desk.md": {
+        "index": 2,
+        "digest": "ce3e5ec266f70b99dd71006e8038288f0da52f669537f3882b7b3509b8c3c4d7",
+        "identity": "",
+        "heading": "Policy Desk"
+      },
+      "Service Health/Service Health.md": {
+        "index": 3,
+        "digest": "15e301283a7f4838a2a1a7d74c9687184527507b8fbf1960d54e59c510601f54",
+        "identity": "",
+        "heading": "Service Health"
+      },
+      "Patch Review/Patch Review.md": {
+        "index": 4,
+        "digest": "2836535accb2d14caf989dc05aa7f5658ee708557fff5f6e08cd59538e6801e7",
+        "identity": "",
+        "heading": "Patch Review"
+      },
+      "Incident Desk/Incident Desk.md": {
+        "index": 5,
+        "digest": "7e3d57e933441abb07126d12c06aa7d6c479dc3d400b17020c2630a2d9b7c32c",
+        "identity": "",
+        "heading": "Incident Desk"
+      },
+      "Campus Fleet/Build a comparison group.md": {
+        "index": 6,
+        "digest": "b44cf4caaba3e505e30a1450174aab83556ea6b7e1ec51c4a9a483de63fef2c7",
+        "identity": "",
+        "heading": "Build a comparison group"
+      },
+      "Campus Fleet/Library print queue disappears.md": {
+        "index": 7,
+        "digest": "60e8a62402789faab8f023ae30b48cad0abbe1a8fd7b8cfc3b36e3ac7cb5f86d",
+        "identity": "",
+        "heading": "Library print queue disappears"
+      },
+      "Campus Fleet/Shared cart misses a check-in.md": {
+        "index": 8,
+        "digest": "7146393d47bdb20d54f0894740eed1f057d1bebec235a3d75e9af49a132edf22",
+        "identity": "",
+        "heading": "Shared cart misses a check-in"
+      },
+      "Incident Desk/Escalate an unexplained change.md": {
+        "index": 9,
+        "digest": "8e0ffc75dd0612b99bbd76f3b15e993c71900ef86c6f7ff7fb62b2b6967e3768",
+        "identity": "",
+        "heading": "Escalate an unexplained change"
+      },
+      "Incident Desk/Record a case timeline.md": {
+        "index": 10,
+        "digest": "24481f676fc1e9267f087bd59c80c95face9995e5ae2245c17ba73bcd085ff3f",
+        "identity": "",
+        "heading": "Record a case timeline"
+      },
+      "Incident Desk/Recovery and lesson learned.md": {
+        "index": 11,
+        "digest": "390ea84e21d8cf5e6b448c5d713bf5e08b845a52d4946c104fbfbc669256bdd0",
+        "identity": "",
+        "heading": "Recovery and lesson learned"
+      },
+      "Patch Review/Pause an incomplete rollout.md": {
+        "index": 12,
+        "digest": "970788d1cd0f8caa54ca823bfac646867fb7b9669efbea53a9da1f2afd14e651",
+        "identity": "",
+        "heading": "Pause an incomplete rollout"
+      },
+      "Patch Review/Pilot and observation window.md": {
+        "index": 13,
+        "digest": "b97be11a95f235bafd90807cb3f13f7c13e25c76cc2f063b0af3bac8c1534892",
+        "identity": "",
+        "heading": "Pilot and observation window"
+      },
+      "Patch Review/Verify an installed build.md": {
+        "index": 14,
+        "digest": "4d5d2158aef4f298875dd3d4b3d0e5b8d8f3f09c60ce5dbb7f9aebf51f2482bd",
+        "identity": "",
+        "heading": "Verify an installed build"
+      },
+      "Policy Desk/Compare assigned and effective policy.md": {
+        "index": 15,
+        "digest": "0b303e2363551e9a73fb2a3fd42ecfa8eb45d5361770bce41a627b318fe7166b",
+        "identity": "",
+        "heading": "Compare assigned and effective policy"
+      },
+      "Policy Desk/Review a group change.md": {
+        "index": 16,
+        "digest": "e8c7c82af4c9ad610a8057d04d2dfee436e93b54d2f9601c775d90cfc8de40e9",
+        "identity": "",
+        "heading": "Review a group change"
+      },
+      "Service Health/Collect a short diagnostic window.md": {
+        "index": 17,
+        "digest": "843f229080549b7eba1002e371a9449fa3212427832bba47a419d3769a102cfe",
+        "identity": "",
+        "heading": "Collect a short diagnostic window"
+      },
+      "Service Health/Compare a reporting gap.md": {
+        "index": 18,
+        "digest": "d8042f0a7deb6af9a50e75a974770e98c067468dd7575f45dca89be1b438db60",
+        "identity": "",
+        "heading": "Compare a reporting gap"
+      },
+      "Service Health/Expected service signals.md": {
+        "index": 19,
+        "digest": "d2c80ca756344a396929ce7a91ed29fc82aba722743cb85bb981014585baa595",
+        "identity": "",
+        "heading": "Expected service signals"
+      }
+    },
+    "linked": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        15
+      ],
+      [
+        2,
+        16
+      ],
+      [
+        3,
+        17
+      ],
+      [
+        3,
+        18
+      ],
+      [
+        3,
+        19
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        6,
+        19
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        7,
+        16
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        8,
+        18
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        9,
+        16
+      ],
+      [
+        9,
+        18
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        10,
+        17
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        19
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "curated": []
+  }
+}

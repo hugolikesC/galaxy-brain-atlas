@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+dist/
+demo/.obsidian/*
+!demo/.obsidian/community-plugins.json
+!demo/.obsidian/plugins/
+demo/.obsidian/plugins/*
+!demo/.obsidian/plugins/galaxy-brain-atlas/
+demo/.obsidian/plugins/galaxy-brain-atlas/*
+!demo/.obsidian/plugins/galaxy-brain-atlas/atlas-seed.json

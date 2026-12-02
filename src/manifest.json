@@ -1,0 +1,9 @@
+{
+  "id": "galaxy-brain-atlas",
+  "name": "Galaxy Atlas",
+  "version": "1.4.0",
+  "minAppVersion": "1.6.0",
+  "description": "Explore your Obsidian notes in two rotatable 3D layouts.",
+  "author": "Galaxy Brain Atlas",
+  "isDesktopOnly": true
+}
